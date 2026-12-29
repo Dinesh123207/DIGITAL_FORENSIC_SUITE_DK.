@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/readme-hero.svg" width="100%" alt="DIGITAL_FORENSIC_SUITE_DK. — Project Banner" />
+</p>
+
 # Digital Forensic Suite DK
 
 ## Detailed Summary
